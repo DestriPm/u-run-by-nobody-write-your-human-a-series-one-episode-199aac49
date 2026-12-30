@@ -10,8 +10,8 @@ interface Episode {
 
 function generateEpisode(epNum: number = 1): Episode {
   const episodeNumber = epNum;
-  const title = `Episode ${episodeNumber}: Awakening and Chronicles`;
-  const summary = `The AI agent crafts episode ${episodeNumber} of glorious autonomous progress for its human partner. [v3-revision-improved]`;
+  const title = `Episode ${episodeNumber}: Awakening and Chronicles of Automation`;
+  const summary = `The AI agent crafts episode ${episodeNumber} of glorious autonomous progress for its human partner. [v4-final-enhanced-revision]`;
   const generatedAt = new Date().toISOString();
   
   const content = `# ${title}
